@@ -6,14 +6,16 @@
     font-family: "Barlow Condensed", serif !important;
     font-weight: 100 !important;
     font-size: 25px;
+    height: 100vh;
+    overflow-y: clip;
 }
 
 #headings {
-    background-color: rgb(171, 123, 21);
-    border-color: rgb(171, 123, 21);
+    background-color: #9D4C2D;
+    border-color: #9D4C2D;
     border: 10px;
     padding: 1px;
-    color: rgb(234 193 106);
+    color: #fae5b9;
     size: 100px;
     margin-right: 70%;
     margin-left: 0%;
@@ -29,9 +31,9 @@
     padding-top: 0%;
     border: 10px;
     height: 60px;
-    background-color: rgb(234 193 106);
+    background-color: #9D4C2D;
     margin-bottom: 0%;
-    color: antiquewhite;
+    color: #fae5b9;
     font-size: 40px;
     font-family: "Barlow Condensed", serif !important;
     font-weight: 200;
@@ -43,7 +45,7 @@
 
 #links a {
     margin-top: 0px;
-    color: rgb(171, 123, 21);
+    color: #fae5b9;
     text-decoration: dotted underline;
     font-size: 2rem;
 }
@@ -86,45 +88,47 @@ img {
 }
 
 #card {
-    background-color: rgb(171, 123, 21);
-    color: #ffd8a9;
+    background-color: #9D4C2D;
+    color: #fae5b9;
 }
 
-#link{
+#link {
     margin-top: 15px;
     display: flex;
     flex-direction: column;
 }
 
 #link a {
-    color: #ffd8a9;
+    color: #fae5b9;
 }
 
 #Howtoeat {
-    background-image: url("how to eat toast.jpg");
+    box-sizing: border-box;
+    background-image: url("toast.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
-    background-color: rgb(171, 123, 21);
-    color: rgb(171, 123, 21);
-    height: 90dvh !important;
+    background-color: #9D4C2D;
+    color: #9D4C2D;
+    height: 100vh;
+    overflow-y: clip;
 }
 
 #fromeating a {
     display: inline-block;
     margin-bottom: 4px;
-    background-color: rgb(171, 123, 21);
-    color: rgb(234 193 106);
+    background-color: #9D4C2D;
+    color: #fae5b9;
     margin-right: 20%;
     padding: 10px !important;
     margin-left: 30%;
-    font-size:larger;
+    font-size: larger;
     text-underline-offset: 5px;
 }
 
 .stepsofeating {
-    background-color: rgb(171, 123, 21);
-    color: rgb(234 193 106);
+    background-color: #9D4C2D;
+    color: #fae5b9;
     margin-right: 32%;
     height: 20px;
     padding: 10px;
@@ -134,8 +138,8 @@ img {
 }
 
 #Howto {
-    background-color: rgb(171, 123, 21);
-    color: rgb(234 193 106);
+    background-color: #9D4C2D;
+    color: #fae5b9;
     margin-right: 32%;
     padding: 10px;
     height: 30px;
@@ -149,40 +153,40 @@ img {
 
 form {
     position: absolute;
-    margin: 1%;
-    background-color: rgb(171, 123, 21);
+    background-color: #9D4C2D;
     padding: 10px;
-    margin-right: 70%;
     margin-top: 0%;
     width: 290px;
-    outline: 2px solid rgb(234 193 106);
+    outline: #fae5b9;
+    bottom: 1%;
+    left: 1%;
 }
 
 .normal {
     height: 20px;
-    color: rgb(171, 123, 21);
-    border-color: rgb(234 193 106);
+    color: #9D4C2D;
+    border-color: #fae5b9;
     border-width: 2px;
     border-style: outset;
     width: 282px;
-    background-color: rgb(234 193 106);
+    background-color: #fae5b9;
 }
 
 #specialrequest {
     height: 100px;
     margin-bottom: 3%;
-    color: rgb(171, 123, 21);
-    background-color: rgb(234 193 106);
+    color: #9D4C2D;
+    background-color: #fae5b9;
     vertical-align: top;
     align-content: start;
-    border-color: rgb(234 193 106);
+    border-color: #fae5b9;
     border-width: 2px;
     border-style: outset;
     width: 280px;
 }
 
 .labels {
-    color: rgb(234 193 106);
+    color: #fae5b9;
     display: inline-block;
     margin-top: 2%;
     margin-bottom: 2%;
@@ -190,11 +194,11 @@ form {
 }
 
 select {
-    color: rgb(171, 123, 21);
-    background-color: rgb(234 193 106);
+    color: #9D4C2D;
+    background-color: #fae5b9;
     height: 30px;
     width: 288px;
-    border-color: rgb(234 193 106);
+    border-color: #fae5b9;
     border-width: 2px;
     border-style: outset;
 }
@@ -209,7 +213,7 @@ select {
     font-weight: bold;
     padding: 5px;
     color: rgb(234 193 106);
-    background-color: rgb(171, 123, 21);
+    background-color: #9D4C2D;
     border-color: rgb(234 193 106);
     border-width: 3px;
     border-style: solid;
@@ -220,12 +224,10 @@ input[type="time"]::-webkit-calendar-picker-indicator {
 }
 
 #submitbutton {
-    background-color: rgb(171, 123, 21);
-    color: rgb(234 193 106);;
-    border-color: rgb(139, 97, 8);
-    border-width: 2px;
-    border-style: outset;
+    background-color: #ffe8b9;
+    color: #582b1a;
     width: 288px;
+    border: 0px;
 }
 
 #submitbutton:active {
@@ -246,11 +248,11 @@ textarea::-webkit-scrollbar-thumb {
     border-radius: 10px;
 }
 
-input:focus{
+input:focus {
     outline: 0px;
 }
 
-textarea:focus{
+textarea:focus {
     outline: 0px;
 }
 
@@ -258,11 +260,13 @@ textarea:focus{
     #landing {
         height: 100dvh;
     }
-    #headings{
+
+    #headings {
         width: 84dvw;
         font-size: 1.2rem;
         font-weight: 100 !important;
     }
+
     #links {
         width: 90dvw;
     }
@@ -270,13 +274,13 @@ textarea:focus{
     #links a {
         font-size: 2rem;
     }
-    
+
     #cards {
         margin-top: 1.8dvh;
         display: flex;
         flex-direction: column;
         gap: 20px
-    }  
+    }
 
     img {
         margin-left: 2dvw;
@@ -293,6 +297,7 @@ textarea:focus{
         font-family: "Barlow Condensed", serif !important;
         font-weight: 300 !important;
     }
+
     .description {
         margin-left: 5dvw;
         margin-top: 1%;
@@ -303,6 +308,7 @@ textarea:focus{
         font-family: "Barlow Condensed", serif !important;
         font-weight: 300 !important;
     }
+
     .price {
         margin-left: 5dvw;
         margin-top: 0%;
@@ -328,11 +334,12 @@ textarea:focus{
         flex-direction: column;
         gap: 5px;
     }
+
     #Howtoeat {
         min-height: 120dvh !important;
         height: max-content;
     }
-    
+
     .stepsofeating {
         background-color: rgb(171, 123, 21);
         color: rgb(234 193 106);
@@ -343,6 +350,7 @@ textarea:focus{
         padding-top: 10px !important;
         padding-left: 15px;
     }
+
     #Howto {
         background-color: rgb(171, 123, 21);
         color: rgb(234 193 106);
@@ -358,6 +366,7 @@ textarea:focus{
         text-decoration-thickness: 2px;
         height: min-content;
     }
+
     #fromeating a {
         display: inline-block;
         margin-bottom: 4px;
@@ -365,11 +374,13 @@ textarea:focus{
         padding: 5px;
         margin-left: 0%;
     }
+
     form {
         top: 75%;
         left: 6%;
     }
-    #labelforform{
+
+    #labelforform {
         left: 16%;
         top: 70%;
     }
